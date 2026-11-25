@@ -12,6 +12,7 @@ public class Q1 {
     //        }
     //    } System.out.println(max);
 
+
        // target element finding 
        int [] arr = {1,2,3,4,5};
        int target = 4;
