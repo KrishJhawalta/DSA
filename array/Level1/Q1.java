@@ -25,6 +25,13 @@ public class Q1 {
        // finding smallest element
     int [] = {1,2,3,4,5};
     int small = arr[0];
+
+    for(int i=0; i<=4; i++){
+        if(arr[i]<small){
+            small = arr[i];
+            
+        }
+    }System.out.println(small);
   
   
     }
