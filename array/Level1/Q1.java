@@ -14,12 +14,18 @@ public class Q1 {
 
 
        // target element finding 
-       int [] arr = {1,2,3,4,5};
-       int target = 4;
-       for(int i=0; i<arr.length-1; i++){
-        if(i==target){
-            System.out.println("Found at index: "+i);
-        }
-       }
+       // int [] arr = {1,2,3,4,5};
+       // int target = 4;
+       // for(int i=0; i<arr.length-1; i++){
+       //  if(i==target){
+       //      System.out.println("Found at index: "+i);
+       //  }
+       // }
+
+       // finding smallest element
+    int [] = {1,2,3,4,5};
+    int small = arr[0];
+  
+  
     }
 }
