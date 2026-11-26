@@ -29,7 +29,7 @@ public class Q1 {
     for(int i=0; i<=4; i++){
         if(arr[i]<small){
             small = arr[i];
-            
+        
         }
     }System.out.println(small);
   
