@@ -13,7 +13,7 @@ public class Q1 {
     //    } System.out.println(max);
 
 
-       // target element finding 
+       // target element finding
        // int [] arr = {1,2,3,4,5};
        // int target = 4;
        // for(int i=0; i<arr.length-1; i++){
@@ -23,16 +23,32 @@ public class Q1 {
        // }
 
        // finding smallest element
-    int [] = {1,2,3,4,5};
-    int small = arr[0];
+    // int [] = {1,2,3,4,5};
+    // int small = arr[0];
 
-    for(int i=0; i<=4; i++){
-        if(arr[i]<small){
-            small = arr[i];
-        
+    // for(int i=0; i<=4; i++){
+    //     if(arr[i]<small){
+    //         small = arr[i];
+
+    //     }
+    // }System.out.println(small);
+
+
+    // finding second largest number
+    int [] arr ={4,22,6,25,9};
+    int largest = arr[0];
+    int secondlarg;
+
+    for(int i=0; i<=arr.length-1; i++){
+        if(arr[i]>largest){
+            secondlarg = arr[i];
+            largest = secondlarg;
+        }else if(arr[i]<largest&&arr[i]>secondlarg){
+            secondlarg = arr[i];
         }
-    }System.out.println(small);
-  
-  
+    }System.out.println("Largest num: "+largest);
+    System.out.println("Second Largest: "+secondlarg);
+
+
     }
 }
