@@ -4,6 +4,8 @@ public class condition{
     int age = 20;
     boolean ticket = true;
 
+
+    // AND condition
     if(age>18&&ticket){
       System.out.println("Eligible");
     }
