@@ -5,7 +5,7 @@ public class condition{
     boolean ticket = true;
 
 
-    // AND condition
+    // AND condition == works only if both condition true
     if(age>18&&ticket){
       System.out.println("Eligible");
     }
