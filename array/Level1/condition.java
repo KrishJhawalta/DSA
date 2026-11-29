@@ -9,5 +9,13 @@ public class condition{
     if(age>18&&ticket){
       System.out.println("Eligible");
     }
+
+/*
+ * True | True = True
+ * True | False = False
+ * False | False = False
+ * False | True = False
+ *
+
   }
 }
