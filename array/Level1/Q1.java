@@ -59,7 +59,9 @@ public class Q1 {
     for(int i=0; i<=6; i++){
       if(arr[i]<small){
         secmall = arr[i];
-
+        small = secsmall;
+      }else if(arr[i]<small&&arr[i]>secsmall){
+        secsmall = arr[i];
       }
     }
 
