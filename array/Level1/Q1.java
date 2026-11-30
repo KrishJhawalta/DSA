@@ -60,7 +60,7 @@ public class Q1 {
       if(arr[i]<small){
         secmall = arr[i];
         small = secsmall;
-      }else if(arr[i]<small&&arr[i]>secsmall){
+      }else if(arr[i]>small&&arr[i]<secsmall){
         secsmall = arr[i];
       }
     }
