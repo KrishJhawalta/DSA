@@ -50,5 +50,23 @@ public class Q1 {
     System.out.println("Second Largest: "+secondlarg);
 
 
+
+
+    int [] arr1 = {5,15,32,22,8,27,40};
+    int small = arr[0];
+    int secsmall;
+
+    for(int i=0; i<=6; i++){
+      if(arr[i]<small){
+        secmall = arr[i];
+
+      }
+    }
+
+
+
+
+
+
     }
 }
