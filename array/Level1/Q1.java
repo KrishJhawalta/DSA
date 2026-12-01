@@ -39,6 +39,7 @@ public class Q1 {
     int largest = arr[0];
     int secondlarg;
 
+    // conditions 
     for(int i=0; i<=arr.length-1; i++){
         if(arr[i]>largest){
             secondlarg = arr[i];
@@ -55,7 +56,7 @@ public class Q1 {
     int [] arr1 = {5,15,32,22,8,27,40};
     int small = arr[0];
     int secsmall;
-
+ // conditions
     for(int i=0; i<=6; i++){
       if(arr[i]<small){
         secmall = arr[i];
