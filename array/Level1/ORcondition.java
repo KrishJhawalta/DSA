@@ -2,7 +2,7 @@ public class ORcondition {
   public static void main(String[]args){
 
 
-    // OR Condition 
+    // OR Condition = Always make true until F | F = F
 int age = 16;
 boolean parentalcontrol = true;
 if(age>18|| parentalcontrol){
