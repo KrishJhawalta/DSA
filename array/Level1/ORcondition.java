@@ -11,7 +11,8 @@ boolean parentalcontrol = true;
 if(age>18|| parentalcontrol){
   System.out.println("Allowed to participate");
 }
-  }else{
+  }
+else{
     System.out.println("Not allowed");
   }
   
