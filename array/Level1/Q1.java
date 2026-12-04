@@ -40,27 +40,27 @@ public class Q1 {
     int secondlarg;
 
     // conditions 
-    for(int i=0; i<=arr.length-1; i++){
-        if(arr[i]>largest){
-            secondlarg = arr[i];
-            largest = secondlarg;
-        }else if(arr[i]<largest&&arr[i]>secondlarg){
-            secondlarg = arr[i];
-        }
-    }System.out.println("Largest num: "+largest);
-    System.out.println("Second Largest: "+secondlarg);
+//    for(int i=0; i<=arr.length-1; i++){
+//        if(arr[i]>largest){
+//            secondlarg = arr[i];
+//            largest = secondlarg;
+//        }else if(arr[i]<largest&&arr[i]>secondlarg){
+//            secondlarg = arr[i];
+//        }
+//    }System.out.println("Largest num: "+largest);
+//    System.out.println("Second Largest: "+secondlarg);
 
 
 
 // finding second smallest number
     int [] arr1 = {5,15,32,22,8,27,40};
     int small = arr[0];
-    int secsmall;
+    int secsmall=0;
  // conditions
     for(int i=0; i<=6; i++){
       if(arr[i]<small){
-        secmall = arr[i];
-        small = secsmall;
+        secsmall = largest;
+        largest = arr[i];
       }else if(arr[i]>small&&arr[i]<secsmall){
         secsmall = arr[i];
       }
