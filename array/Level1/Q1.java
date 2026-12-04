@@ -56,12 +56,16 @@ public class Q1 {
     int [] arr1 = {5,15,32,22,8,27,40};
     int small = arr[0];
     int secsmall=0;
+
+
  // conditions
+
     for(int i=0; i<=6; i++){
       if(arr[i]<small){
         secsmall = largest;
         largest = arr[i];
-      }else if(arr[i]>small&&arr[i]<secsmall){
+}
+      else if(arr[i]>small&&arr[i]<secsmall){
         secsmall = arr[i];
       }
     }
