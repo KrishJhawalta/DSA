@@ -1,6 +1,7 @@
 public class condition{
   public static void main(String[] args) {
-    
+  
+    // variables
     int age = 20;
     boolean ticket = true;
 
