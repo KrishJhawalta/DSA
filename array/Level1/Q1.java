@@ -51,12 +51,10 @@ public class Q1 {
 //    System.out.println("Second Largest: "+secondlarg);
 
 
-
 // finding second smallest number
     int [] arr1 = {5,15,32,22,8,27,40};
     int small = arr[0];
     int secsmall=0;
-
 
  // conditions
 
@@ -69,11 +67,6 @@ public class Q1 {
         secsmall = arr[i];
       }
     }
-
-
-
-
-
 
     }
 }
