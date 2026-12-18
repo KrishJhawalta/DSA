@@ -5,7 +5,7 @@ public class ORcondition {
 int age = 16;
 boolean parentalcontrol = true;
 
-// Condition
+   // Condition
 if(age>18|| parentalcontrol){
   System.out.println("Allowed to participate");
 }
